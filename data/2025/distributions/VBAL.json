@@ -1,0 +1,46 @@
+{
+  "name": "VBAL",
+  "distributions": [
+    {
+      "recordDate": "2025-04-01",
+      "paymentDate": "2025-04-08",
+      "total": 0.18885,
+      "actualAmountOfEligibleDividends": 0.03622,
+      "foreignNonBusinessIncome": 0.11177,
+      "otherIncome": 0.05359,
+      "returnOfCapital": 0.00036,
+      "foreignNonBusinessIncomeTaxPaid": 0.01309
+    },
+    {
+      "recordDate": "2025-07-02",
+      "paymentDate": "2025-07-09",
+      "total": 0.19960,
+      "actualAmountOfEligibleDividends": 0.03828,
+      "foreignNonBusinessIncome": 0.11813,
+      "otherIncome": 0.05664,
+      "returnOfCapital": 0.00038,
+      "foreignNonBusinessIncomeTaxPaid": 0.01383
+    },
+    {
+      "recordDate": "2025-10-01",
+      "paymentDate": "2025-10-08",
+      "total": 0.18118,
+      "actualAmountOfEligibleDividends": 0.03475,
+      "foreignNonBusinessIncome": 0.10724,
+      "otherIncome": 0.05141,
+      "returnOfCapital": 0.00034,
+      "foreignNonBusinessIncomeTaxPaid": 0.01256
+    },
+    {
+      "recordDate": "2025-12-30",
+      "paymentDate": "2026-01-07",
+      "total": 0.67343,
+      "capitalGains": 0.43024,
+      "actualAmountOfEligibleDividends": 0.04664,
+      "foreignNonBusinessIncome": 0.14393,
+      "otherIncome": 0.06901,
+      "returnOfCapital": 0.00046,
+      "foreignNonBusinessIncomeTaxPaid": 0.01685
+    }
+  ]
+}

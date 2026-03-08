@@ -1,0 +1,21 @@
+{
+  "account": "Wealthsimple",
+  "VBAL": [
+    { "date": "2025-04-01", "ownedShares": 2028.5407 },
+    { "date": "2025-07-02", "ownedShares": 2040.956 },
+    { "date": "2025-10-01", "ownedShares": 2.6069 },
+    { "date": "2025-12-30", "ownedShares": 254.6749 }
+  ],
+  "XBAL": [
+    { "date": "2025-03-26", "ownedShares": 0 },
+    { "date": "2025-06-25", "ownedShares": 45.2324 },
+    { "date": "2025-09-24", "ownedShares": 250.3913 },
+    { "date": "2025-12-30", "ownedShares": 0 }
+  ],
+  "XGRO": [
+    { "date": "2025-03-26", "ownedShares": 0 },
+    { "date": "2025-06-25", "ownedShares": 31.0533 },
+    { "date": "2025-09-24", "ownedShares": 199.8062 },
+    { "date": "2025-12-30", "ownedShares": 0 }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "Webull",
+  "VBAL": [
+    { "date": "2025-04-01", "ownedShares": 0 },
+    { "date": "2025-07-02", "ownedShares": 0 },
+    { "date": "2025-10-01", "ownedShares": 2048 },
+    { "date": "2025-12-30", "ownedShares": 2078 }
+  ]
+}

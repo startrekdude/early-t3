@@ -1,0 +1,52 @@
+{
+  "name": "XGRO",
+  "distributions": [
+    {
+      "recordDate": "2025-03-26",
+      "paymentDate": "2025-03-31",
+      "total": 0.11100,
+      "actualAmountOfEligibleDividends": 0.02766,
+      "actualAmountOfNonEligibleDividends": 0.00002,
+      "foreignNonBusinessIncome": 0.06509,
+      "otherIncome": 0.02326,
+      "returnOfCapital": 0.00129,
+      "foreignNonBusinessIncomeTaxPaid": 0.00632
+    },
+    {
+      "recordDate": "2025-06-25",
+      "paymentDate": "2025-06-30",
+      "capitalGainsDistributedAsCash": true,
+      "total": 0.23500,
+      "capitalGains": 0.00001,
+      "actualAmountOfEligibleDividends": 0.05857,
+      "actualAmountOfNonEligibleDividends": 0.00004,
+      "foreignNonBusinessIncome": 0.13778,
+      "otherIncome": 0.04925,
+      "returnOfCapital": 0.00272,
+      "foreignNonBusinessIncomeTaxPaid": 0.01337
+    },
+    {
+      "recordDate": "2025-09-24",
+      "paymentDate": "2025-09-29",
+      "total": 0.11600,
+      "actualAmountOfEligibleDividends": 0.02891,
+      "actualAmountOfNonEligibleDividends": 0.00002,
+      "foreignNonBusinessIncome": 0.06802,
+      "otherIncome": 0.02431,
+      "returnOfCapital": 0.00134,
+      "foreignNonBusinessIncomeTaxPaid": 0.00660
+    },
+    {
+      "recordDate": "2025-12-30",
+      "paymentDate": "2026-01-05",
+      "total": 0.64493,
+      "capitalGains": 0.43843,
+      "actualAmountOfEligibleDividends": 0.05147,
+      "actualAmountOfNonEligibleDividends": 0.00003,
+      "foreignNonBusinessIncome": 0.12108,
+      "otherIncome": 0.04328,
+      "returnOfCapital": 0.00239,
+      "foreignNonBusinessIncomeTaxPaid": 0.01175
+    }
+  ]
+}

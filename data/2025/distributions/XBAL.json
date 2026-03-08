@@ -1,0 +1,56 @@
+{
+  "name": "XBAL",
+  "distributions": [
+    {
+      "recordDate": "2025-03-26",
+      "paymentDate": "2025-03-31",
+      "capitalGainsDistributedAsCash": true,
+      "total": 0.15300,
+      "capitalGains": 0.00002,
+      "actualAmountOfEligibleDividends": 0.02468,
+      "actualAmountOfNonEligibleDividends": 0.00001,
+      "foreignNonBusinessIncome": 0.07146,
+      "otherIncome": 0.06180,
+      "returnOfCapital": 0.00097,
+      "foreignNonBusinessIncomeTaxPaid": 0.00594
+    },
+    {
+      "recordDate": "2025-06-25",
+      "paymentDate": "2025-06-30",
+      "capitalGainsDistributedAsCash": true,
+      "total": 0.23900,
+      "capitalGains": 0.00003,
+      "actualAmountOfEligibleDividends": 0.03855,
+      "actualAmountOfNonEligibleDividends": 0.00002,
+      "foreignNonBusinessIncome": 0.11164,
+      "otherIncome": 0.09653,
+      "returnOfCapital": 0.00151,
+      "foreignNonBusinessIncomeTaxPaid": 0.00928
+    },
+    {
+      "recordDate": "2025-09-24",
+      "paymentDate": "2025-09-29",
+      "capitalGainsDistributedAsCash": true,
+      "total": 0.14900,
+      "capitalGains": 0.00002,
+      "actualAmountOfEligibleDividends": 0.02403,
+      "actualAmountOfNonEligibleDividends": 0.00001,
+      "foreignNonBusinessIncome": 0.06961,
+      "otherIncome": 0.06018,
+      "returnOfCapital": 0.00094,
+      "foreignNonBusinessIncomeTaxPaid": 0.00579
+    },
+    {
+      "recordDate": "2025-12-30",
+      "paymentDate": "2026-01-05",
+      "total": 0.67072,
+      "capitalGains": 0.46349,
+      "actualAmountOfEligibleDividends": 0.03343,
+      "actualAmountOfNonEligibleDividends": 0.00002,
+      "foreignNonBusinessIncome": 0.09681,
+      "otherIncome": 0.08371,
+      "returnOfCapital": 0.00131,
+      "foreignNonBusinessIncomeTaxPaid": 0.00805
+    }
+  ]
+}
